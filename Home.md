@@ -1,6 +1,6 @@
 Welcome to the Islami-App wiki!
 
-**#  Features:**
+### **#  Features:**
 ## All Quran's surahs with focused pages for every one ,you can search for every surah and saving feature for every surah you have read.
 ## All Ahadeeth with focused pages for every one.
 ## Sebha for Tasbeeh with animation for every tasbeeh.
